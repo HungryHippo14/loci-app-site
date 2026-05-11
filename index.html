@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loci - Private & Local AI</title>
+  <meta name="description" content="Loci is a private, local AI app for iPhone and Mac.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7faf8;
+      --fg: #10201c;
+      --muted: #5e6f69;
+      --card: #ffffff;
+      --line: #dfe9e5;
+      --accent: #18c8aa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08100f;
+        --fg: #effbf7;
+        --muted: #9ab0aa;
+        --card: #101b19;
+        --line: #21322e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(880px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 80px;
+    }
+    .brand { font-weight: 800; font-size: 24px; letter-spacing: 0; }
+    .links { display: flex; gap: 18px; flex-wrap: wrap; }
+    a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 65%, transparent); }
+    h1 {
+      margin: 0 0 20px;
+      max-width: 760px;
+      font-size: clamp(44px, 8vw, 84px);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+    p { max-width: 680px; color: var(--muted); margin: 0 0 24px; }
+    .card {
+      margin-top: 56px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 14px;
+    }
+    .card strong { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <div class="brand">Loci</div>
+      <div class="links">
+        <a href="/loci-app-site/privacy/">Privacy</a>
+        <a href="/loci-app-site/support/">Support</a>
+      </div>
+    </nav>
+
+    <h1>Private & Local AI.</h1>
+    <p>Loci is a local-first AI app for iPhone and Mac. It is designed for everyday chat, writing, research, voice, files, and images while keeping your work on your device whenever possible.</p>
+
+    <div class="card">
+      <strong>For App Review:</strong>
+      <p>This public page exists so Apple reviewers and users can access Loci support and privacy information without signing into any deployment platform.</p>
+    </div>
+  </main>
+</body>
+</html>

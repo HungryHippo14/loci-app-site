@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support - Loci</title>
+  <meta name="description" content="Support information for Loci.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7faf8;
+      --fg: #10201c;
+      --muted: #5e6f69;
+      --card: #ffffff;
+      --line: #dfe9e5;
+      --accent: #18c8aa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08100f;
+        --fg: #effbf7;
+        --muted: #9ab0aa;
+        --card: #101b19;
+        --line: #21322e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(820px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .brand { font-weight: 800; font-size: 22px; }
+    .links { display: flex; gap: 18px; flex-wrap: wrap; }
+    a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 65%, transparent); }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(38px, 7vw, 64px);
+      line-height: 1.03;
+      letter-spacing: 0;
+    }
+    p, li { color: var(--muted); }
+    .card {
+      margin-top: 32px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 14px;
+    }
+    strong { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a class="brand" href="/loci-app-site/">Loci</a>
+      <div class="links">
+        <a href="/loci-app-site/privacy/">Privacy</a>
+        <a href="/loci-app-site/support/">Support</a>
+      </div>
+    </nav>
+
+    <h1>Support</h1>
+    <p>Need help with Loci for iPhone, iPad, or Mac? Send a note and include your device, app version, and what you were trying to do.</p>
+
+    <div class="card">
+      <p><strong>Email:</strong> <a href="mailto:mwpersonal130@gmail.com">mwpersonal130@gmail.com</a></p>
+      <p><strong>Common fixes:</strong> update to the latest app version, restart the app, check local model availability, and make sure required permissions are enabled for files, images, microphone, speech, and notifications.</p>
+    </div>
+  </main>
+</body>
+</html>
