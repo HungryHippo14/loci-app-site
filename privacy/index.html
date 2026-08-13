@@ -3,137 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy - Loci</title>
-  <meta name="description" content="Privacy policy for Loci, a private and local AI app for iPhone and Mac.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://lociai.app/privacy/">
+  <title>Loci Privacy Policy Has Moved</title>
+  <meta name="description" content="Read the current Loci privacy policy on the official Loci app website.">
   <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f7faf8;
-      --fg: #10201c;
-      --muted: #5e6f69;
-      --card: #ffffff;
-      --line: #dfe9e5;
-      --accent: #18c8aa;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #08100f;
-        --fg: #effbf7;
-        --muted: #9ab0aa;
-        --card: #101b19;
-        --line: #21322e;
-      }
-    }
+    :root { color-scheme: light dark; --bg: #f7faf8; --fg: #10201c; --muted: #5e6f69; --card: #fff; --line: #dfe9e5; --accent: #087d6f; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #08100f; --fg: #effbf7; --muted: #abc0ba; --card: #101b19; --line: #294039; --accent: #43e0c4; } }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
-    }
-    main {
-      width: min(820px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 48px 0 72px;
-    }
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 48px;
-    }
-    .brand { font-weight: 800; font-size: 22px; }
-    .links { display: flex; gap: 18px; flex-wrap: wrap; }
-    a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 65%, transparent); }
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(38px, 7vw, 64px);
-      line-height: 1.03;
-      letter-spacing: 0;
-    }
-    .date { color: var(--muted); margin: 0 0 40px; }
-    h2 { margin: 36px 0 10px; font-size: 22px; letter-spacing: 0; }
-    p, li { color: var(--muted); }
-    p { margin: 0 0 16px; }
-    ul { margin: 0 0 16px; padding-left: 22px; }
-    strong { color: var(--fg); }
-    .summary {
-      padding: 24px;
-      border: 1px solid var(--line);
-      background: var(--card);
-      border-radius: 14px;
-      margin-bottom: 36px;
-    }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(720px, calc(100% - 40px)); margin: 0 auto; padding: 80px 0; }
+    article { padding: clamp(28px, 6vw, 52px); border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+    h1 { margin: 0 0 18px; font-size: clamp(42px, 9vw, 68px); line-height: 1; }
+    p { color: var(--muted); }
+    a { color: var(--accent); font-weight: 700; }
   </style>
 </head>
 <body>
   <main>
-    <nav>
-      <a class="brand" href="/loci-app-site/">Loci</a>
-      <div class="links">
-        <a href="/loci-app-site/privacy/">Privacy</a>
-        <a href="/loci-app-site/support/">Support</a>
-      </div>
-    </nav>
-
-    <h1>Privacy Policy</h1>
-    <p class="date">Effective date: May 11, 2026</p>
-
-    <div class="summary">
-      <p><strong>Loci is designed to be local-first.</strong> Your chats, prompts, replies, files, images, and voice interactions are not sold, not used for advertising, and not uploaded to Loci servers for AI processing.</p>
-    </div>
-
-    <p>This Privacy Policy explains how Loci ("Loci", "we", "our", or "the app") handles information when you use the Loci app for iPhone, iPad, or Mac.</p>
-
-    <h2>What Loci Stores on Your Device</h2>
-    <p>Loci may store the following information locally on your device so the app can work:</p>
-    <ul>
-      <li>Conversation history, prompts, replies, titles, and settings.</li>
-      <li>Files and images you choose to attach to a conversation.</li>
-      <li>Model preferences, downloaded model status, and local runtime settings.</li>
-      <li>Voice, notification, appearance, context window, and diagnostics preferences.</li>
-    </ul>
-    <p>This local data stays on your device unless you choose to export it, share it, back it up through your operating system, or configure a feature that explicitly uses another service.</p>
-
-    <h2>AI Processing</h2>
-    <p>Loci is built around on-device and local AI models. When you use local models, your prompts, replies, attached files, and images are processed on your device or on a local runtime you control.</p>
-    <p>If you explicitly configure an external model provider or another third-party tool in the future, information you send through that feature may be handled by that provider according to its own terms and privacy policy. Loci does not sell your content or use it for advertising.</p>
-
-    <h2>Diagnostics</h2>
-    <p>Loci may offer an optional diagnostics setting. If you turn diagnostics on, we may receive limited technical information such as app version, operating system version, device class, feature usage, crash reports, performance timing, retries, and error states.</p>
-    <p>Diagnostics are used to improve reliability and performance. Diagnostics are not intended to include your prompts, replies, files, images, audio, calendars, contacts, or other personal content.</p>
-
-    <h2>Files, Images, Microphone, Speech, and Notifications</h2>
-    <p>Loci asks for permissions only when a feature needs them:</p>
-    <ul>
-      <li><strong>Files and images:</strong> Used to attach content you choose to a chat.</li>
-      <li><strong>Microphone and speech:</strong> Used for voice input and conversation mode. We do not use your voice for advertising.</li>
-      <li><strong>Notifications:</strong> Used to let you know when a reply or long-running task is ready.</li>
-    </ul>
-    <p>Some speech, dictation, backup, crash reporting, or notification functionality may involve Apple operating system services. Those services are governed by Apple's terms and privacy policies.</p>
-
-    <h2>Purchases</h2>
-    <p>If Loci offers paid features, purchases are handled by Apple through the App Store. We do not receive your full payment card details.</p>
-
-    <h2>What We Do Not Do</h2>
-    <ul>
-      <li>We do not sell your personal information.</li>
-      <li>We do not use your chats, prompts, replies, files, images, or audio for advertising.</li>
-      <li>We do not require a hosted Loci account to use local chat features.</li>
-    </ul>
-
-    <h2>Data Deletion</h2>
-    <p>You can delete local conversations and app data from within the app or by deleting the app from your device. If you have shared diagnostics or contacted support and want associated support records deleted, contact us using the address below.</p>
-
-    <h2>Children's Privacy</h2>
-    <p>Loci is not directed to children under 13. We do not knowingly collect personal information from children under 13.</p>
-
-    <h2>Changes to This Policy</h2>
-    <p>We may update this policy as Loci changes. If we make material changes, we will update the effective date and publish the revised policy here.</p>
-
-    <h2>Contact</h2>
-    <p>Questions or requests: <a href="mailto:mwpersonal130@gmail.com">mwpersonal130@gmail.com</a></p>
+    <article>
+      <h1>Privacy policy moved.</h1>
+      <p>This archived page has been replaced. Read the <a href="https://lociai.app/privacy/">current Loci privacy policy</a> on the official Loci app website.</p>
+    </article>
   </main>
 </body>
 </html>

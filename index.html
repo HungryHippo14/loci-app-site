@@ -3,84 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loci - Private & Local AI</title>
-  <meta name="description" content="Loci is a private, local AI app for iPhone and Mac.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://lociai.app/">
+  <title>Loci Has Moved | Official Loci App Site</title>
+  <meta name="description" content="The official Loci app website is lociai.app.">
   <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f7faf8;
-      --fg: #10201c;
-      --muted: #5e6f69;
-      --card: #ffffff;
-      --line: #dfe9e5;
-      --accent: #18c8aa;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #08100f;
-        --fg: #effbf7;
-        --muted: #9ab0aa;
-        --card: #101b19;
-        --line: #21322e;
-      }
-    }
+    :root { color-scheme: light dark; --bg: #f7faf8; --fg: #10201c; --muted: #5e6f69; --card: #fff; --line: #dfe9e5; --accent: #087d6f; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #08100f; --fg: #effbf7; --muted: #abc0ba; --card: #101b19; --line: #294039; --accent: #43e0c4; } }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
-    }
-    main {
-      width: min(880px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 72px 0;
-    }
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 80px;
-    }
-    .brand { font-weight: 800; font-size: 24px; letter-spacing: 0; }
-    .links { display: flex; gap: 18px; flex-wrap: wrap; }
-    a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 65%, transparent); }
-    h1 {
-      margin: 0 0 20px;
-      max-width: 760px;
-      font-size: clamp(44px, 8vw, 84px);
-      line-height: 0.98;
-      letter-spacing: 0;
-    }
-    p { max-width: 680px; color: var(--muted); margin: 0 0 24px; }
-    .card {
-      margin-top: 56px;
-      padding: 28px;
-      border: 1px solid var(--line);
-      background: var(--card);
-      border-radius: 14px;
-    }
-    .card strong { color: var(--fg); }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(720px, calc(100% - 40px)); margin: 0 auto; padding: 80px 0; }
+    article { padding: clamp(28px, 6vw, 52px); border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+    h1 { margin: 0 0 18px; font-size: clamp(42px, 9vw, 72px); line-height: 1; }
+    p { color: var(--muted); }
+    a { color: var(--accent); font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
   </style>
 </head>
 <body>
   <main>
-    <nav>
-      <div class="brand">Loci</div>
-      <div class="links">
-        <a href="/loci-app-site/privacy/">Privacy</a>
-        <a href="/loci-app-site/support/">Support</a>
-      </div>
-    </nav>
-
-    <h1>Private & Local AI.</h1>
-    <p>Loci is a local-first AI app for iPhone and Mac. It is designed for everyday chat, writing, research, voice, files, and images while keeping your work on your device whenever possible.</p>
-
-    <div class="card">
-      <strong>For App Review:</strong>
-      <p>This public page exists so Apple reviewers and users can access Loci support and privacy information without signing into any deployment platform.</p>
-    </div>
+    <article>
+      <h1>Loci has moved.</h1>
+      <p>The official website for the Loci app is now <a href="https://lociai.app/">lociai.app</a>. Loci is private AI that runs on your device, with official downloads for iPhone, iPad, Android, Mac, and Windows.</p>
+      <nav aria-label="Official Loci links">
+        <a href="https://lociai.app/">Official Loci app site</a>
+        <a href="https://lociai.app/about/">About Loci</a>
+        <a href="https://lociai.app/support/">Support</a>
+        <a href="https://lociai.app/privacy/">Privacy</a>
+      </nav>
+    </article>
   </main>
 </body>
 </html>
